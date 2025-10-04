@@ -7,7 +7,7 @@ def main():
     print(f"Nuovo ordine: ID={ordine1.orderId}, Cliente={ordine1.customerName}, Stato={ordine1.status}")
 
     ordine1.status = "SHIPPED"
-    print(f"Stato aggiornato: {ordine1.status}")
+    print(f"Stato aggiornato: {ordine1.status}") 
 
     ordine1.status = "DELIVERED"
     print(f"Ordine consegnato: {ordine1.status}")

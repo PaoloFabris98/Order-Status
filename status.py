@@ -1,6 +1,6 @@
 from enum import Enum
 
-class Status(Enum):
+class Status(Enum): 
     PENDING = 1
     PROCESSING = 2
     SHIPPED = 3
