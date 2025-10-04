@@ -1,0 +1,23 @@
+# Ignora cartelle di cache Python
+__pycache__/
+*/__pycache__/
+**/__pycache__/
+
+# File compilati Python
+*.pyc
+*.pyo
+*.pyd
+
+# Ambiente virtuale (se usi venv)
+venv/
+.env/
+
+# File temporanei di IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# File di sistema comuni
+.DS_Store
+Thumbs.db
